@@ -1,0 +1,5 @@
+[
+  { "name": "OpenWeather", "url": "https://api.openweathermap.org" },
+  { "name": "GitHub API",  "url": "https://api.github.com" },
+  { "name": "Cat Facts",   "url": "https://catfact.ninja/fact" }
+]
